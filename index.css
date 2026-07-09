@@ -1,0 +1,105 @@
+.red {
+    background: #f87171;
+}
+
+.orange {
+    background: #fb923c;
+}
+
+.amber {
+    background: #fbbf24;
+}
+
+.yellow {
+    background: #facc15;
+}
+
+.lime {
+    background: #a3e635;
+}
+
+.green {
+    background: #4ade80;
+}
+
+.emerald {
+    background: #34d399;
+}
+
+.cyan {
+    background: #22d3ee;
+}
+
+.lightblue {
+    background: #38bdf8;
+}
+
+.blue {
+    background: #60a5fa;
+}
+
+.indigo {
+    background: #818cf8;
+}
+
+.purple {
+    background: #c084fc;
+}
+
+.fuchsia {
+    background: #e879f9;
+}
+
+.pink {
+    background: #f472b6;
+}
+
+.rose {
+    background: #fb7185;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+    padding: 40px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.palette {
+    display: flex;
+    flex-wrap: wrap;
+    /* allows wrapping to next row */
+    gap: 15px;
+}
+
+.color {
+    flex: 1 1 200px;
+    /* flex-grow | flex-shrink | flex-basis */
+    height: 100px;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+
+    display: flex;
+    /* center text */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.color span {
+    font-size: 14px;
+    font-weight: normal;
+}
